@@ -8,7 +8,7 @@ Configuration - Details on how to configure the Ultralogger
 
 Downloading Data - How to download and interpret data from the Ultralogger
 
-Flight Preparation - Preparing the Ultralogger for flight 
+Flight Preparation & Rocket Integration - Preparing the Ultralogger for flight, and installing it in your rocket.
 
 Technical Specifications - Details on the design and absolute maximums of the Ultralogger
 
