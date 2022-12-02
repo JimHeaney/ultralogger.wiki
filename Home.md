@@ -2,7 +2,7 @@
 
 The Ultralogger is a compact and lightweight data logger, small enough to fit comfortably in a 17mm body tube, for use on both low and high-power rockets. 
 
-## Table of Contents:
+## Table of Contents
 
 Configuration - Details on how to configure the Ultralogger
 
