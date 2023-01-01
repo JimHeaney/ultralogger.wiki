@@ -1,6 +1,6 @@
 # Downloading Data
 
-To download data, you must first connect to the Ultralogger the same way you would if you were configuring it. See the [Configuration](https://github.com/JimHeaney/ultralogger/wiki/Configuration)page for more information. 
+To download data, you must first connect to the Ultralogger the same way you would if you were configuring it. See the [Configuration](https://github.com/JimHeaney/ultralogger/wiki/Configuration) page for more information. 
 
 _Note: Forget to change units before the flight? Changing units and saving those changes before downloading data will automatically change them on the data output!_
 
