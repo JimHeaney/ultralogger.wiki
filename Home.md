@@ -4,13 +4,13 @@ The Ultralogger is a compact and lightweight data logger, small enough to fit co
 
 ## Table of Contents
 
-Configuration - Details on how to configure the Ultralogger
+[Configuration](https://github.com/JimHeaney/ultralogger/wiki/Configuration) - Details on how to configure the Ultralogger
 
-Downloading Data - How to download and interpret data from the Ultralogger
+[Downloading Data](https://github.com/JimHeaney/ultralogger/wiki/Downloading-Data) - How to download and interpret data from the Ultralogger
 
-Flight Preparation & Rocket Integration - Preparing the Ultralogger for flight, and installing it in your rocket.
+[Flight Preparation & Rocket Integration](https://github.com/JimHeaney/ultralogger/wiki/Flight-Preparation-&-Rocket-Integration) - Preparing the Ultralogger for flight, and installing it in your rocket.
 
-Technical Specifications - Details on the design and absolute maximums of the Ultralogger
+[Technical Specifications](https://github.com/JimHeaney/ultralogger/wiki/Technical-Specifications) - Details on the design and absolute maximums of the Ultralogger
 
 ## License
 
